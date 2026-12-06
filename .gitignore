@@ -9,18 +9,22 @@ build/
 .next/
 out/
 coverage/
+.vercel/
 
-# Env
+# Env and local tooling
 .env
 .env.*
 !.env.example
+.grok/
 
-# Logs
+# Logs and QA artifacts
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 *.log
+screenshots/
+artifacts/
 
 # Editors / OS
 .vscode/
@@ -28,5 +32,9 @@ pnpm-debug.log*
 .DS_Store
 Thumbs.db
 
-# Deploy
-.vercel/
+# Prompt attachments
+attachments/
+
+# Local tooling
+.tanstack/
+*.zip
